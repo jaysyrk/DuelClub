@@ -1,0 +1,28 @@
+name: DuelClub
+version: '${project.version}'
+main: dev.jaysyrk.duelclub.DuelClubPlugin
+api-version: '1.21'
+author: jaysyrk
+description: PvP-club style duels inside a live survival server. Server-side only.
+folia-supported: false
+
+commands:
+  duel:
+    description: Challenge a player to a duel, or manage duel requests.
+    usage: /duel <player> [kit]
+    aliases: [d, duels]
+  spectate:
+    description: Spectate an ongoing duel.
+    usage: /spectate <player>
+    aliases: [spec]
+
+permissions:
+  duelclub.duel:
+    description: Send and accept duel requests.
+    default: true
+  duelclub.spectate:
+    description: Spectate duels.
+    default: true
+  duelclub.admin:
+    description: Reload config, inspect arenas, force-end duels.
+    default: op
